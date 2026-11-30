@@ -83,7 +83,7 @@ softwareupdate --install-rosetta
    chmod +x qCS_3.2_installer_glnxa64.install
    ./qCS_3.2_installer_glnxa64.install
    ```
-3. In the wizard, accept the license, select your MATLAB R2023b or MATLAB Runtime R2023b folder, and install qCS to your home directory:
+3. In the wizard, accept the license, select your MATLAB R2023b or MATLAB Runtime R2023b folder, and install qCS to a folder in your home directory whose path has no spaces:
    - (accept the license) > MATLAB Runtime: Use existing MATLAB Runtime > (select `/usr/local/MATLAB/MATLAB_Runtime/R2023b`, or a MATLAB R2023b folder such as `/usr/local/MATLAB/R2023b`) > installation folder: `~/qCS` > [Install]
 4. Start qCS from the `application` folder and pass the same R2023b folder:
    ```bash
@@ -102,7 +102,7 @@ softwareupdate --install-rosetta
    ```powershell
    .\qCS_3.2_installer_win64.exe
    ```
-3. In the wizard, accept the license, select MATLAB Runtime R2023b, and install qCS to a folder under `C:\Users\<user>\` that does not need administrator rights. An installed MATLAB Runtime R2023b is found automatically.
+3. In the wizard, accept the license, select MATLAB Runtime R2023b, and install qCS to a folder under `C:\Users\<user>\` that does not need administrator rights and whose path has no spaces. An installed MATLAB Runtime R2023b is found automatically.
    - (accept the license) > MATLAB Runtime: Use existing MATLAB Runtime > (select your R2023b folder, for example `C:\Program Files\MATLAB\MATLAB Runtime\R2023b` or `C:\MATLAB`) > installation folder: `C:\Users\<user>\qCS` > [Install]
 4. Start qCS from the `application` folder:
    ```powershell
